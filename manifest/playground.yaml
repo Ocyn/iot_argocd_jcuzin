@@ -38,7 +38,7 @@ metadata:
 spec:
   ingressClassName: traefik
   rules:
-  - host: playground.localhost
+  - host: michel.localhost
     http:
         paths:
           - path: /
