@@ -29,22 +29,22 @@ spec:
     port: 8888
   selector:
     app: playground
----
-apiVersion: networking.k8s.io/v1
-kind: Ingress
-metadata:
-  name: playground
-  namespace: dev
-spec:
-  ingressClassName: traefik
-  rules:
-  - host: michel.localhost
-    http:
-        paths:
-          - path: /
-            pathType: Prefix
-            backend:
-              service:
-                name: playground
-                port:
-                  number: 8888
+# ---
+# apiVersion: networking.k8s.io/v1
+# kind: Ingress
+# metadata:
+#   name: playground
+#   namespace: dev
+# spec:
+#   ingressClassName: traefik
+#   rules:
+#   - host: michel.localhost
+#     http:
+#         paths:
+#           - path: /
+#             pathType: Prefix
+#             backend:
+#               service:
+#                 name: playground
+#                 port:
+#                   number: 8888
